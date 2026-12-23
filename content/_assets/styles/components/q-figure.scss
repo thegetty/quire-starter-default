@@ -604,5 +604,11 @@ div.multimedia {
     &:not(:last-child) {
       margin-right: 1rem;
     }
+
+    &,
+    .annotations-ui__input,
+    .annotations-ui__label {
+      cursor: pointer;
+    }
   }
 }
